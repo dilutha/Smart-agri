@@ -1,0 +1,53 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ==========================
+# Ignore Datasets
+# ==========================
+datasets/
+dataset/
+data/
+
+# ==========================
+# ML Model Artifacts (Optional)
+# Uncomment if you don't want to commit trained models
+# ==========================
+# *.pkl
+# *.joblib
+# *.h5
+# *.keras
+# *.pt
+# *.pth
+
+# ==========================
+# Build Files
+# ==========================
+build/
+dist/
+*.egg-info/
